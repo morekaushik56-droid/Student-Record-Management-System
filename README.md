@@ -107,5 +107,4 @@ I also learned how to organize a Python project and use a virtual environment.
 #Python #PythonProgramming #LearningByDoing #StudentProject #CodomaxDigitalSolutions
 
 ## Author
-
-Add your name and GitHub profile details here before publishing.
+Kaushik More GitHub profile:- morekaushik56-droid
