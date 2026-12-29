@@ -34,7 +34,7 @@ A beginner-friendly Python CLI project for the **Functions, Files & Exception Ha
 ### 1. Download or clone this repository
 
 ```bash
-git clone https://github.com/YOUR-USERNAME/student-record-management-system.git
+https://github.com/morekaushik56-droid/Student-Record-Management-System.git
 cd student-record-management-system
 ```
 
